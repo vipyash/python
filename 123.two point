@@ -1,0 +1,13 @@
+numbers = [2,7,11,15]
+target = 9
+left=0
+right=len(numbers)-1
+while left < right:
+  csum=numbers[left]+numbers[right]
+  if target==csum:
+    print([left,right])
+    break
+  elif csum > target:
+    right-=1
+  else:
+    left+=1
